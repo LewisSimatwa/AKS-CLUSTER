@@ -1,0 +1,6 @@
+resource_group_name = "aks-secure-rg"
+location            = "East US"
+prefix              = "secure"
+kubernetes_version  = "1.31"
+node_count          = 2
+node_vm_size        = "Standard_B2s"

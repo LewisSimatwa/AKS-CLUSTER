@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-sample-app
+  namespace: default
+spec:
+  podSelector:
+    matchLabels:
+      app: sample-app
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress:
+    - ports:
+        - protocol: TCP
+          port: 80 # allow HTTP traffic in to the app
+  egress:
+    - ports:
+        - protocol: TCP
+          port: 443 # allow HTTPS out (for Key Vault calls)
+        - protocol: TCP
+          port: 53 # allow DNS
+        - protocol: UDP
+          port: 53 # allow DNS (UDP)

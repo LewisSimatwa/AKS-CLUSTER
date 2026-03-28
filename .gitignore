@@ -1,0 +1,17 @@
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfvars
+terraform/*.plan
+terraform/*.tfplan
+
+# Kubernetes secrets
+kubernetes/longhorn/backup-secret.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/kubernetes/longhorn/backup-secret.yaml 
